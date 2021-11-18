@@ -29,7 +29,7 @@
 
 ![图片alt](https://serverless-article-picture.oss-cn-hangzhou.aliyuncs.com/1635319587379_20211027072627561648.png)
 
-> 更多关于 Serverless Devs 的介绍可以参考[项目介绍文档](./docs/zh/readme.md)
+> 更多关于 Serverless Devs 的介绍可以参考[项目介绍文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/readme.md)
 
 # 快速上手
 
@@ -40,18 +40,18 @@ $ npm install @serverless-devs/s -g
 ```
 ❸ 在命令行中执行命令`s`，并按回车，开启你的 Serverless 之旅；   
 
-> 更多详细信息可以参考[Serverless Devs 安装文档](./docs/zh/install.md)和[快速入门指南](./docs/zh/quick_start.md)
+> 更多详细信息可以参考[Serverless Devs 安装文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/install.md)和[快速入门指南](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/quick_start.md)
 
 # 帮助文档
 
-- [安装文档](./docs/zh/install.md)
-- [命令行操作](./docs/zh/command/readme.md)
-- [Yaml规范](./docs/zh/yaml.md)
-- [CI/CD平台集成](./docs/zh/cicd.md)
+- [安装文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/install.md)
+- [命令行操作](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/command/readme.md)
+- [Yaml规范](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/yaml.md)
+- [CI/CD平台集成](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/cicd.md)
 
-> 如果您想为 Serverless Devs 贡献 Package（包括组件和应用），您可以参考 [Package开发文档](./docs/zh/package_dev.md)   
+> 如果您想为 Serverless Devs 贡献 Package（包括组件和应用），您可以参考 [Package开发文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/package_dev.md)   
 
-> Serverless Devs 天然支持 Yaml 模式与 Cli 模式，关于两者的区别和试用场景，可以参考文档[ Yaml 模式 Cli 模式对比](./docs/zh/yaml_and_cli.md)
+> Serverless Devs 天然支持 Yaml 模式与 Cli 模式，关于两者的区别和试用场景，可以参考文档[ Yaml 模式 Cli 模式对比](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/yaml_and_cli.md)
 
 
 # 相关资源
@@ -66,13 +66,13 @@ $ npm install @serverless-devs/s -g
 
 > 尽管以上 FaaS 平台/产品已经有人贡献或在持续维护中，但是我们仍然非常欢迎大家可以参与贡献/维护，除此之外，其他的 FaaS 平台/产品（例如 Google Cloud Platform Functions、Azure Functions等），我们也非常期望社区的小伙伴们可以参与开发和贡献。
 
-> 🚀 除此之外 Serverless Devs 项目还拥有很多优秀的组件和应用，可以参考[Awesome](./docs/zh/awesome.md)
+> 🚀 除此之外 Serverless Devs 项目还拥有很多优秀的组件和应用，可以参考[Awesome](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/awesome.md)
 
 # 项目贡献
 
-我们非常希望您可以和我们一起贡献这个项目。贡献内容包括不限于代码的维护、应用/组件的贡献、文档的完善等，更多详情可以参考[ 🏆 贡献指南](./CONTRIBUTING.md)。
+我们非常希望您可以和我们一起贡献这个项目。贡献内容包括不限于代码的维护、应用/组件的贡献、文档的完善等，更多详情可以参考[ 🏆 贡献指南](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/CONTRIBUTING.md)。
 
-与此同时，我们也非常感谢所有[ 👬 参与贡献的小伙伴](./CONTRIBUTORS.md)，为 Serverless Devs 项目贡献的努力和汗水。
+与此同时，我们也非常感谢所有[ 👬 参与贡献的小伙伴](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/CONTRIBUTORS.md)，为 Serverless Devs 项目贡献的努力和汗水。
 
 # 开源许可
 
@@ -82,4 +82,4 @@ Serverless Devs 遵循 [MIT License](./LICENSE) 开源许可。
 
 -----------
 
-> Serverless Devs 开发者工具遵循 [Serverless Devs Model](./spec/readme.md)，更多模型/规范信息可以参考 [Serverless Registry Model](./spec/zh/0.0.1/serverless_registry_model/readme.md)，[Serverless User Model](./spec/zh/0.0.1/serverless_user_model/readme.md) 以及 [Serverless Package Model](./spec/zh/0.0.1/serverless_pacakge_model/readme.md)；另外，关于项目设计的一些细节可以参考[开发者工具设计文档](./docs/zh/tool.md)
+> Serverless Devs 开发者工具遵循 [Serverless Devs Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/readme.md)，更多模型/规范信息可以参考 [Serverless Registry Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.1/serverless_registry_model/readme.md)，[Serverless User Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.1/serverless_user_model/readme.md) 以及 [Serverless Package Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.1/serverless_pacakge_model/readme.md)；另外，关于项目设计的一些细节可以参考[开发者工具设计文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/tool.md)
