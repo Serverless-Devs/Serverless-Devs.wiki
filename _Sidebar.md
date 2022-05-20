@@ -20,3 +20,10 @@
 - [Serverless Registry Model](https://github.com/Serverless-Devs/Serverless-Devs/tree/master/spec/zh/0.0.2/serverless_registry_model)
 - [Serverless Package Model](https://github.com/Serverless-Devs/Serverless-Devs/tree/master/spec/zh/0.0.2/serverless_package_model)
 - [Serverless User Model](https://github.com/Serverless-Devs/Serverless-Devs/tree/master/spec/zh/0.0.2/serverless_user_model)
+
+厂商支持
+- [阿里云函数计算（FC）](https://github.com/devsapp/fc)
+- [AWS Lambda](https://github.com/devscomp/lambda)
+- [百度智能云函数计算（CFC）](https://github.com/xinwuyun/cfc)
+- [华为云函数工作流（FG）](https://github.com/xinwuyun/fg)
+- [腾讯云云函数（SCF）](https://github.com/devscomp/scf)
