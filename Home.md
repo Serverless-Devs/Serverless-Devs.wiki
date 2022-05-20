@@ -47,6 +47,7 @@ $ npm install @serverless-devs/s -g
 - [安装文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/install.md)
 - [命令行操作](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/command/readme.md)
 - [Yaml规范](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/yaml.md)
+- [配置继承/多环境](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/extend.md)
 - [CI/CD平台集成](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/cicd.md)
 
 > 如果您想为 Serverless Devs 贡献 Package（包括组件和应用），您可以参考 [Package开发文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/package_dev.md)   
@@ -82,4 +83,4 @@ Serverless Devs 遵循 [MIT License](./LICENSE) 开源许可。
 
 -----------
 
-> Serverless Devs 开发者工具遵循 [Serverless Devs Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/readme.md)，更多模型/规范信息可以参考 [Serverless Registry Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.1/serverless_registry_model/readme.md)，[Serverless User Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.1/serverless_user_model/readme.md) 以及 [Serverless Package Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.1/serverless_pacakge_model/readme.md)；另外，关于项目设计的一些细节可以参考[开发者工具设计文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/tool.md)
+> Serverless Devs 开发者工具遵循 [Serverless Devs Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/readme.md)，更多模型/规范信息可以参考 [Serverless Registry Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.2/serverless_registry_model/readme.md)，[Serverless User Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.2/serverless_user_model/readme.md) 以及 [Serverless Package Model](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/spec/zh/0.0.2/serverless_pacakge_model/readme.md)；另外，关于项目设计的一些细节可以参考[开发者工具设计文档](https://github.com/Serverless-Devs/Serverless-Devs/blob/master/docs/zh/tool.md)
